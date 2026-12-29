@@ -1,4 +1,3 @@
-```jsx
 import { useNavigate } from "react-router-dom";
 
 function Home() {
@@ -12,9 +11,13 @@ function Home() {
   };
 
   return (
-    <div style={{ position: "relative", minHeight: "100vh", padding: "30px" }}>
-
-      {/* Logout Button */}
+    <div
+      style={{
+        position: "relative",
+        minHeight: "100vh",
+        padding: "30px",
+      }}
+    >
       <button
         onClick={handleLogout}
         style={{
@@ -42,10 +45,8 @@ function Home() {
       <p>
         Email: {user?.email}
       </p>
-
     </div>
   );
 }
 
 export default Home;
-```
